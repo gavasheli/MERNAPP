@@ -1,0 +1,18 @@
+npm init
+
+npm install dotenv
+npm i body-parser
+npm i express
+npm i mongoose
+npm install --save-dev nodemon
+
+run server/backend => node index.js  ||  nodemon index.js
+
+front end
+npm create vite@latest
+
+npm i bootstrap
+
+start: npm run dev
+
+current video: https://www.youtube.com/watch?v=OLwfbchjs88&list=PL1oBBulPlvs97CWAXfqLJra7TamlwsfdS&index=9
